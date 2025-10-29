@@ -16,6 +16,6 @@ jobs:
           set -e
           curl -sS -X POST "https://api.telegram.org/bot${TG_TOKEN}/sendMessage" \
             -d chat_id="${TG_CHAT}" \
-            -d text="🚀 Push в ${{ github.repository }} → ветка: ${{ github.ref_name }} → автор: ${{ github.actor }}" \
+            -d text="Push в ${{ github.repository }} → ветка: ${{ github.ref_name }} → автор: ${{ github.actor }}" \
             -d parse_mode="HTML" \
             -d disable_web_page_preview=true
